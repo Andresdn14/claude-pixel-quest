@@ -1,0 +1,8 @@
+{
+  "name": "pixel-quest",
+  "version": "0.2.0",
+  "description": "Dark pixel-art game theme: the world changes with what Claude is doing, RPG dialog boxes, quest toasts, and a tiny HUD for your 5-hour and weekly limits.",
+  "author": { "name": "Andresdn14", "url": "https://github.com/Andresdn14" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

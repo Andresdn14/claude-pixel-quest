@@ -1,0 +1,5 @@
+{
+  "name": "claude-pixel-quest",
+  "owner": { "name": "Andresdn14" },
+  "plugins": [{ "name": "pixel-quest", "source": "./", "description": "Dark pixel-art game theme for Claude, with a usage HUD." }]
+}
